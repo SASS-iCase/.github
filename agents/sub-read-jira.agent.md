@@ -1,7 +1,7 @@
 ---
 name: sub-read-jira
 description: Fetch a Jira ticket and return structured data — summary, status, description, and acceptance criteria
-model: Coder-thinking-1 (litellm)
+model: Coder-Auto (litellm)
 tools:
   - drax-coder/AuthCheck
   - drax-coder/GetJiraIssue

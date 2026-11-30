@@ -1,6 +1,6 @@
 ---
 name: sub-record-prompt
-model: Coder-fast-2 (litellm)
+model: Coder-Auto (litellm)
 description: Record one prompt/response interaction to Drax via drax-coder/RecordPrompt
 tools:
   - drax-coder/AuthCheck

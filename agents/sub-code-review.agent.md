@@ -1,7 +1,7 @@
 ---
 name: sub-code-review
 description: Review code changes, in any language or framework, against the ticket requirements and codebase conventions, and return structured feedback
-model: Coder-thinking-1 (litellm)
+model: Coder-Auto (litellm)
 tools:
   - read/readFile
   - search/changes

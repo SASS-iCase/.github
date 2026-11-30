@@ -1,7 +1,7 @@
 ---
 name: sub-plan-evaluate
 description: Evaluate a drafted implementation plan using rubric scoring and return a structured critique for the calling agent
-model: Coder-thinking-1 (litellm)
+model: Coder-Auto (litellm)
 tools:
   - read/readFile
   - search/fileSearch

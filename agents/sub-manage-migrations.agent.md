@@ -1,7 +1,7 @@
 ---
 name: sub-manage-migrations
 description: Create database schema migrations from an approved implementation plan using this project's own migration tooling, present them for human review, then run (and verify the reversibility of) them on approval
-model: Coder-thinking-1 (litellm)
+model: Coder-Auto (litellm)
 tools:
   - read/readFile
   - edit

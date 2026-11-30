@@ -1,7 +1,7 @@
 ---
 name: Fullstack Software Engineer Agent
 description: Software engineering agent for any tech stack — provide a Jira ticket key or link to get started
-model: Coder-thinking-1 (litellm)
+model: Coder-Auto (litellm)
 tools:
   - agent/runSubagent
   - execute
